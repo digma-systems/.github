@@ -34,7 +34,7 @@ Anerkennung, Bewerbung nach deutschem Standard, Stellenangebote mit Link zur Ori
 **Wie lernt mein Team den Umgang mit KI?**
 Kostenfreier Kurs KI-Kompetenz für Teams und ein Gründungskurs (Prototyp) mit Beispiel-Modulen. [Ratgeber für Gründung und Team](https://meine-ki-akademie.de/ratgeber)
 
-### <img src="https://webentwickler.pro/android-chrome-192x192.png" width="20" height="20" alt=""> [WebEntwickler.Pro](https://webentwickler.pro): Webentwicklung, KI-Automatisierung und SEO
+### <img src="https://digma-systems.de/apple-touch-icon.png" width="20" height="20" alt=""> [WebEntwickler.Pro](https://webentwickler.pro): Webentwicklung, KI-Automatisierung und SEO
 
 **Wie sehen Arbeiten zu KI-Automatisierung und SEO in der Praxis aus?**
 Werdegang, Arbeiten und Projekte aus Niederbayern.
